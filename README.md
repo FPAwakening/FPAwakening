@@ -1,14 +1,16 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./night.jpg">
-  <img src="./dawn.jpg" width="100%" alt="系着橙色围巾的白狐坐在山崖上，望向远处的雪山和云海">
+  <img src="./dawn.jpg" width="100%" alt="A white fox in an orange scarf sitting on a cliff, looking out over snow mountains and a sea of clouds">
 </picture>
 
-### 你好，我是 FPAwakening
+### Hi, I'm FPAwakening
 
-最近在做 [**Kaelvik**](https://github.com/FPAwakening/kaelvik)，一个开源的桌面编程 Agent。
+I'm building [**Kaelvik**](https://github.com/FPAwakening/kaelvik), an open-source desktop coding agent for private enterprise networks.
 
-我希望它修 Bug 的时候，先把原因讲清楚，等我看过方案再改代码。改完还得跑一遍测试。要是把手机页面上的按钮改没了，最好能直接圈出来给我看。
+I want it to explain the cause before it fixes a bug, wait for me to look over the plan before it changes code, and run the tests when it's done. And if it makes a button disappear on a phone page, it should circle it and show me.
 
-**设计笔记**　[子 Agent 的独立工作区](https://github.com/FPAwakening/kaelvik/blob/main/docs/adr/0028-writable-subagents.md)　·　[自动验证](https://github.com/FPAwakening/kaelvik/blob/main/docs/adr/0029-automatic-verification.md)　·　[视觉回归](https://github.com/FPAwakening/kaelvik/blob/main/docs/adr/0061-browser-viewports-and-visual-regression.md)
+**Design notes**　[Writable sub-agents in their own worktrees](https://github.com/FPAwakening/kaelvik/blob/main/docs/adr/0028-writable-subagents.md)　·　[Automatic verification](https://github.com/FPAwakening/kaelvik/blob/main/docs/adr/0029-automatic-verification.md)　·　[Visual regression](https://github.com/FPAwakening/kaelvik/blob/main/docs/adr/0061-browser-viewports-and-visual-regression.md)
 
-[**扩展市场**](https://github.com/FPAwakening/kaelvik-market) 里有「订单对账」技能和「青瓷」主题，想写扩展可以从这两个例子看起。
+The [**extension market**](https://github.com/FPAwakening/kaelvik-market) has an order-reconciliation skill and a celadon theme; if you want to write an extension, start from those two examples.
+
+Community: [LINUX DO](https://linux.do)
